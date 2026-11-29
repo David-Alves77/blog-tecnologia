@@ -1,9 +1,6 @@
-
 # Blog de Tecnologia
 
-Aplicação front-end desenvolvida com Next.js, React,
-TypeScript e Tailwind CSS, com artigos sobre programação,
-Python, React e Next.js.
+Aplicação front-end desenvolvida com Next.js, React, TypeScript e Tailwind CSS, com artigos sobre programação, Python, React e Next.js.
 
 ## Site publicado
 
@@ -11,7 +8,7 @@ https://blog-tecnologia-qq5n.vercel.app
 
 ## Tecnologias utilizadas
 
-- Next.js
+- Next.js 16.4.6
 - React
 - TypeScript
 - Tailwind CSS
@@ -22,24 +19,50 @@ https://blog-tecnologia-qq5n.vercel.app
 
 ## Como executar
 
-1. Instale as dependências:
+Clone o repositório:
 
-   npm ci
+```bash
+git clone https://github.com/David-Alves77/blog-tecnologia.git
+cd blog-tecnologia
+```
 
-2. Inicie o projeto:
+Instale as dependências:
 
-   npm run dev
+```bash
+npm ci
+```
 
-3. Acesse http://localhost:3000
+Inicie o projeto:
+
+```bash
+npm run dev
+```
+
+Acesse http://localhost:3000.
 
 ## Testes e validações
 
-- npm run lint
-- npm run test
-- npm run build
+```bash
+npm run lint
+npm run test
+npm run build
+npm audit
+```
 
-Os quatro testes automatizados passaram durante a
-validação do projeto.
+Resultados da validação:
+
+- ESLint executado sem erros.
+- Quatro testes automatizados aprovados.
+- Build de produção concluído com sucesso.
+- Zero vulnerabilidades identificadas pelo npm audit.
+
+## Atualização de segurança
+
+O Next.js foi atualizado da versão 16.4.3 para a versão 16.4.6.
+
+Também foi executado o comando `npm audit fix` para corrigir vulnerabilidades nas dependências relacionadas ao ESLint e TypeScript.
+
+Após a atualização, todos os testes, lint e build foram executados novamente com sucesso.
 
 ## Pipeline CI/CD
 
@@ -51,19 +74,15 @@ O projeto utiliza GitHub Actions para automatizar:
 - Build de produção.
 - Deploy automático na Vercel.
 
-A validação ocorre em pushes e pull requests para
-a branch main.
+A validação ocorre em pushes e pull requests para a branch main.
 
-O deploy ocorre após a validação bem-sucedida
-de um push na branch main.
+O deploy ocorre após a validação bem-sucedida de um push na branch main.
 
 ## Otimização de performance
 
-O projeto foi submetido a uma análise de performance
-utilizando o Lighthouse do Chrome DevTools.
+O projeto foi submetido a uma análise de performance utilizando o Lighthouse do Chrome DevTools.
 
-O objetivo foi identificar gargalos, otimizar recursos
-e comparar os resultados antes e depois das alterações.
+O objetivo foi identificar gargalos, otimizar recursos e comparar os resultados antes e depois das alterações.
 
 ### Gargalos identificados
 
@@ -90,17 +109,29 @@ e comparar os resultados antes e depois das alterações.
 - Definição das dimensões das imagens para evitar CLS.
 - Minificação automática pelo build de produção do Next.js.
 
-O projeto original não possuía imagens nos artigos.
-As capas foram adicionadas já otimizadas para demonstrar
-as técnicas de compressão e carregamento sob demanda.
+O projeto original não possuía imagens nos artigos. As capas foram adicionadas já otimizadas para demonstrar técnicas de compressão e carregamento sob demanda.
 
-Não foi necessário substituir bibliotecas, pois o
-projeto já possuía poucas dependências principais.
+Não foi necessário substituir bibliotecas, pois o projeto já possuía poucas dependências principais.
+
+## Metodologia de avaliação
+
+- Ferramenta: Lighthouse do Chrome DevTools.
+- Versão do Lighthouse: PREENCHER.
+- Dispositivo: PREENCHER.
+- Modo de análise: Navigation (confirmar).
+- Categoria: Performance.
+- Configuração de rede: PREENCHER.
+- Data da medição inicial: PREENCHER.
+- Data das medições finais: PREENCHER.
+- URL: https://blog-tecnologia-qq5n.vercel.app
+
+Foram realizadas três medições após as otimizações para reduzir a influência das variações de desempenho entre execuções.
 
 ## Comparativo de performance
 
 | Métrica | Antes | Depois (mediana) | Melhoria |
-|---|---:|---:|---:|
+| --- | --- | --- | --- |
+| Performance | 95 | PREENCHER | PREENCHER |
 | FCP | 1,0 s | 1,0 s | Estável |
 | LCP | 2,6 s | 2,4 s | 7,7% |
 | TBT | 150 ms | 110 ms | 26,7% |
@@ -110,18 +141,18 @@ projeto já possuía poucas dependências principais.
 ### Medições após a otimização
 
 | Métrica | Teste 1 | Teste 2 | Teste 3 |
-|---|---:|---:|---:|
-| Performance | 97 | Não registrado | 98 |
+| --- | --- | --- | --- |
+| Performance | 97 | PREENCHER | 98 |
 | FCP | 1,0 s | 1,0 s | 1,0 s |
 | LCP | 2,4 s | 2,5 s | 2,3 s |
 | TBT | 110 ms | 240 ms | 50 ms |
 | CLS | 0 | 0 | 0 |
 | Speed Index | 1,0 s | 1,0 s | 1,0 s |
 
-### Melhor resultado obtido
+### Melhor resultado registrado
 
 - Performance inicial: 95 pontos.
-- Melhor performance final: 98 pontos.
+- Performance final registrada: 98 pontos.
 - Ganho observado: 3 pontos.
 - Redução do LCP: 11,5%.
 - Redução do TBT: 66,7%.
@@ -131,7 +162,7 @@ projeto já possuía poucas dependências principais.
 
 ### Antes da otimização
 
-![Relatório inicial](relatorios/antes.png)
+![Relatório inicial do Lighthouse](relatorios/antes.png)
 
 ### Diagnósticos iniciais
 
@@ -139,34 +170,34 @@ projeto já possuía poucas dependências principais.
 
 ### Depois da otimização
 
-![Relatório final](relatorios/depois.png)
+![Relatório final do Lighthouse](relatorios/depois.png)
 
 ### Métricas finais
 
-![Métricas finais](relatorios/metricas-depois.png)
+![Métricas finais do Lighthouse](relatorios/metricas-depois.png)
+
+## Comparativo visual
+
+| Antes da otimização | Depois da otimização |
+| --- | --- |
+| ![Antes](relatorios/antes.png) | ![Depois](relatorios/depois.png) |
 
 ## Conclusão
 
-As otimizações permitiram obter melhorias nas métricas
-de carregamento e processamento do navegador, mesmo
-com a inclusão de três imagens no projeto.
+As otimizações permitiram obter melhorias nas métricas de carregamento e processamento do navegador, mesmo com a inclusão de três imagens no projeto.
 
-A pontuação de performance passou de 95 para até
-98 pontos nas medições realizadas.
+A pontuação de performance passou de 95 para 98 pontos no melhor resultado registrado.
 
-Foi utilizada a mediana de três testes finais para
-reduzir a influência das variações do Lighthouse.
+A mediana das métricas de tempo foi calculada utilizando três medições finais para reduzir a influência das variações do Lighthouse.
 
-Como foi realizada apenas uma medição inicial, não é
-possível atribuir toda a melhoria exclusivamente às
-alterações implementadas.
+Como foi realizada apenas uma medição inicial, não é possível atribuir toda a melhoria exclusivamente às alterações implementadas.
 
-O projeto demonstra a aplicação prática de técnicas
-de otimização de performance em aplicações web modernas.
+Além das otimizações de desempenho, foram realizadas atualizações de segurança nas dependências, mantendo todos os testes e validações funcionando corretamente.
+
+O projeto demonstra a aplicação prática de técnicas de otimização de performance, segurança e integração contínua em aplicações web modernas.
 
 ## Autor
 
 David Alves
 
-Projeto desenvolvido durante o curso de Desenvolvedor
-Full Stack Python da EBAC.
+Projeto desenvolvido durante o curso de Desenvolvedor Full Stack Python da EBAC.
